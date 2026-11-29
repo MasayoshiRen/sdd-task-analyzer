@@ -38,5 +38,5 @@ jobs:
         run: python -m pytest --version
 
       - name: Executar testes Pytest
-        run: python -m pytest tests/tests_harness.py -v
+        run: python -m pytest tests/test_harness.py -v
 
